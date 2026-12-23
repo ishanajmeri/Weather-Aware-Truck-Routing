@@ -5,6 +5,7 @@ Milecast helps a dispatcher compare truck routes before a trip. It estimates whe
 | At a glance | |
 | --- | --- |
 | **Live app** | [Open Milecast on Render](https://weather-aware-truck-routing-b7yt.onrender.com/) |
+| **Video demo** | https://drive.google.com/file/d/1whZL8-5wm59UMJIUZClIjHIxuXrvNlDe/view?usp=sharing |
 | **Start here** | [Run locally](#run-locally) · [Review walkthrough](#review-walkthrough) |
 | **Default trip** | Ahmedabad → Surat, Gujarat, with both stops editable |
 | **Planning** | Up to 3 truck routes · checkpoints every 10, 25, or 50 miles · 48-hour forecast timeline |
