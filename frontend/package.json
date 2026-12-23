@@ -1,0 +1,28 @@
+{
+  "name": "milecast",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@maplibre/maplibre-gl-leaflet": "^0.1.4",
+    "@mui/icons-material": "^7.3.0",
+    "@mui/material": "^7.3.0",
+    "leaflet": "^1.9.4",
+    "maplibre-gl": "^6.23.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.2.0"
+  }
+}
